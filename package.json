@@ -1,0 +1,26 @@
+{
+  "name": "atividade3ppi",
+  "version": "1.0.0",
+  "description": "realizacao da atividade solicitada",
+  "homepage": "https://github.com/guazv/Atividade-3-PPI#readme",
+  "bugs": {
+    "url": "https://github.com/guazv/Atividade-3-PPI/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guazv/Atividade-3-PPI.git"
+  },
+  "license": "ISC",
+  "author": "Gustavo Azevedo",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2"
+  }
+}

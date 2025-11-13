@@ -1,0 +1,7 @@
+<%- include('layout', { body: '' }) %>
+<h2>Bem-vindo ao sistema de cadastro!</h2>
+<% if (usuario) { %>
+  <p>Logado como <strong><%= usuario %></strong></p>
+<% } else { %>
+  <p>Você não está logado.</p>
+<% } %>

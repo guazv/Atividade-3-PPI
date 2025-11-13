@@ -1,0 +1,42 @@
+<%- include('layout', { body: '' }) %>
+<h2>Cadastro de Fornecedor</h2>
+
+<form method="POST" action="/cadastro">
+  <label>CNPJ:</label><br>
+  <input name="cnpj" value="<%= dados.cnpj || '' %>">
+  <p style="color:red"><%= erros.cnpj || '' %></p>
+
+  <label>Razão Social:</label><br>
+  <input name="razao" value="<%= dados.razao || '' %>">
+  <p style="color:red"><%= erros.razao || '' %></p>
+
+  <label>Nome Fantasia:</label><br>
+  <input name="fantasia" value="<%= dados.fantasia || '' %>">
+  <p style="color:red"><%= erros.fantasia || '' %></p>
+
+  <label>Endereço:</label><br>
+  <input name="endereco" value="<%= dados.endereco || '' %>">
+  <p style="color:red"><%= erros.endereco || '' %></p>
+
+  <label>Cidade:</label><br>
+  <input name="cidade" value="<%= dados.cidade || '' %>">
+  <p style="color:red"><%= erros.cidade || '' %></p>
+
+  <label>UF:</label><br>
+  <input name="uf" value="<%= dados.uf || '' %>">
+  <p style="color:red"><%= erros.uf || '' %></p>
+
+  <label>CEP:</label><br>
+  <input name="cep" value="<%= dados.cep || '' %>">
+  <p style="color:red"><%= erros.cep || '' %></p>
+
+  <label>Email:</label><br>
+  <input name="email" value="<%= dados.email || '' %>">
+  <p style="color:red"><%= erros.email || '' %></p>
+
+  <label>Telefone:</label><br>
+  <input name="telefone" value="<%= dados.telefone || '' %>">
+  <p style="color:red"><%= erros.telefone || '' %></p>
+
+  <button type="submit">Cadastrar</button>
+</form>

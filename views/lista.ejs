@@ -1,0 +1,29 @@
+<%- include('layout', { body: '' }) %>
+<h2>Fornecedores Cadastrados</h2>
+
+<% if (fornecedores.length === 0) { %>
+  <p>Nenhum fornecedor cadastrado ainda.</p>
+<% } else { %>
+  <table border="1" cellpadding="5">
+    <tr>
+      <th>CNPJ</th>
+      <th>Razão Social</th>
+      <th>Fantasia</th>
+      <th>Cidade</th>
+      <th>UF</th>
+      <th>Email</th>
+      <th>Telefone</th>
+    </tr>
+    <% fornecedores.forEach(f => { %>
+      <tr>
+        <td><%= f.cnpj %></td>
+        <td><%= f.razao %></td>
+        <td><%= f.fantasia %></td>
+        <td><%= f.cidade %></td>
+        <td><%= f.uf %></td>
+        <td><%= f.email %></td>
+        <td><%= f.telefone %></td>
+      </tr>
+    <% }) %>
+  </table>
+<% } %>

@@ -1,0 +1,8 @@
+<%- include('layout', { body: '' }) %>
+<h2>Login</h2>
+<form method="POST" action="/login">
+  Usuário: <input name="usuario"><br>
+  Senha: <input type="password" name="senha"><br>
+  <button type="submit">Entrar</button>
+</form>
+<p style="color:red"><%= mensagem %></p>
